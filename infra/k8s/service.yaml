@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: vigilant-siddharth-a22b1f105d-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: vigilant-siddharth-a22b1f105d
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
